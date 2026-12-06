@@ -11,9 +11,9 @@ jobs:
 
         steps:
             - name: Checkout
-              uses: actions/checkout@v6
+              uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6.1.0
             - name: Set up using pnpm
-              uses: oBusk/action-pnpm-setup@v1
+              uses: oBusk/action-pnpm-setup@c5d4059d656d2e8dd0704906e49f059fd4304069 # v1.0.0
             - name: Check Linting
               run: pnpm run lint
 
@@ -25,8 +25,8 @@ jobs:
 
         steps:
             - name: Checkout
-              uses: actions/checkout@v6
+              uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6.1.0
             - name: Set up using pnpm
-              uses: oBusk/action-pnpm-setup@v1
+              uses: oBusk/action-pnpm-setup@c5d4059d656d2e8dd0704906e49f059fd4304069 # v1.0.0
             - name: Build Project
               run: pnpm run build
